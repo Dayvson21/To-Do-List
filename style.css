@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background: black;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+  }
+  
+  .container {
+    background: rgb(64, 5, 90);
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 1px 2px 6px 10px rgb(95, 11, 140);
+    width: 500px;
+  }
+  
+  h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  form {
+    display: flex;
+    gap: 10px;
+  }
+  
+  input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  
+  input::placeholder {
+    color: rgb(95, 11, 140);
+  }
+  button {
+    padding: 10px 15px;
+    border: none;
+    background: rgb(95, 11, 140);
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: rgb(180, 92, 228);
+  }
+  
+  ul {
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    color: white;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  li.completed span {
+    text-decoration: line-through;
+    color: gray;
+  }
+  
+  .actions button {
+    margin-left: 5px;
+    border: 1px solid black;
+    background: rgb(174, 69, 231);
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+  }
+
+  /* Botão verde */
+.btn-concluir {
+    background-color: #28a745;
+  }
+  
+  .btn-concluir:hover {
+    background-color: #218838;
+  }
+  
+  /* Botão vermelho */
+  .btn-desmarcar {
+    background-color: #dc3545;
+  }
+  
+  .btn-desmarcar:hover {
+    background-color: #c82333;
+  }
+  
+  /* Botão remover pode ser cinza */
+  .btn-remover {
+    background-color: #890707;
+  }
+  
+  .btn-remover:hover {
+    background-color: #e10e0e;
+  }
+  
+  /* Botão editar (azul) */
+.btn-editar {
+    background-color: #007bff;
+  }
+  
+  .btn-editar:hover {
+    background-color: rgb(95, 11, 140);
+  }
+  
